@@ -1,52 +1,52 @@
 {
-    "updated_at": "2026-12-08 07:25:04",
+    "updated_at": "2026-12-09 19:31:41",
     "prices": {
         "btmh": [
             {
-                "type": "Nhẫn ép vỉ Vàng Rồng Thăng Long",
-                "buy": "13.300.000",
-                "sell": ""
+                "type": "Vàng trang sức 24K (99.9)",
+                "buy": "13.040.000",
+                "sell": "13.540.000"
             },
             {
-                "type": "Bạc Tứ Quý BTMH 999 1 lượng",
-                "buy": "1.583.000",
-                "sell": "1.862.000"
+                "type": "Vàng trang sức 24K (999.9)",
+                "buy": "13.050.000",
+                "sell": "13.550.000"
             },
             {
-                "type": "Bạc thỏi BTMH 999 1 KG",
-                "buy": "42.214.000",
-                "sell": "43.520.000"
+                "type": "Kim Gia Bảo Gift 24K",
+                "buy": "13.750.000",
+                "sell": "14.150.000"
             },
             {
-                "type": "Bạc Thỏi BTMH 1 lượng",
-                "buy": "1.583.000",
-                "sell": "1.632.000"
+                "type": "Vàng miếng SJC (Cty CP BTMH)",
+                "buy": "13.250.000",
+                "sell": "13.650.000"
             },
             {
-                "type": "Tiểu Kim Cát - 0,3 chỉ",
-                "buy": "1.335.000",
-                "sell": "1.375.000"
+                "type": "Đồng vàng Kim Gia Bảo Hoa Sen",
+                "buy": "13.250.000",
+                "sell": "13.650.000"
             }
         ],
         "phu_quy": [
             {
                 "type": "Vàng miếng SJC",
-                "buy": "13.200.000",
-                "sell": "13.700.000"
+                "buy": "13.250.000",
+                "sell": "13.650.000"
             },
             {
                 "type": "Nhẫn tròn Phú Quý 999.9",
-                "buy": "13.200.000",
+                "buy": "13.250.000",
                 "sell": "13.600.000"
             },
             {
                 "type": "Phú Quý 1 Lượng 999.9",
-                "buy": "13.200.000",
+                "buy": "13.250.000",
                 "sell": "13.600.000"
             },
             {
                 "type": "Phú quý 1 lượng 99.9",
-                "buy": "13.190.000",
+                "buy": "13.240.000",
                 "sell": "13.590.000"
             },
             {
@@ -71,23 +71,23 @@
             },
             {
                 "type": "Vàng nguyên liệu 999,9",
-                "buy": "11.850.000",
-                "sell": ""
-            },
-            {
-                "type": "Vàng 999.0  phi SJC",
                 "buy": "11.800.000",
                 "sell": ""
             },
             {
+                "type": "Vàng 999.0  phi SJC",
+                "buy": "11.750.000",
+                "sell": ""
+            },
+            {
                 "type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
-                "buy": "157.200",
-                "sell": "162.100"
+                "buy": "155.800",
+                "sell": "160.600"
             },
             {
                 "type": "Đồng bạc mỹ nghệ 999",
-                "buy": "157.200",
-                "sell": "184.900"
+                "buy": "155.800",
+                "sell": "183.300"
             }
         ]
     }
