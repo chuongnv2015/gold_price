@@ -1,7 +1,22 @@
 {
-    "updated_at": "2026-12-09 19:31:41",
+    "updated_at": "2026-12-10 22:12:29",
     "prices": {
         "btmh": [
+            {
+                "type": "Bạc Tứ Quý BTMH 999 1 lượng",
+                "buy": "1.564.000",
+                "sell": "1.840.000"
+            },
+            {
+                "type": "Bạc thỏi BTMH 999 1 KG",
+                "buy": "41.707.000",
+                "sell": "42.987.000"
+            },
+            {
+                "type": "Bạc Thỏi BTMH 1 lượng",
+                "buy": "1.564.000",
+                "sell": "1.612.000"
+            },
             {
                 "type": "Vàng trang sức 24K (99.9)",
                 "buy": "13.040.000",
@@ -11,21 +26,6 @@
                 "type": "Vàng trang sức 24K (999.9)",
                 "buy": "13.050.000",
                 "sell": "13.550.000"
-            },
-            {
-                "type": "Kim Gia Bảo Gift 24K",
-                "buy": "13.750.000",
-                "sell": "14.150.000"
-            },
-            {
-                "type": "Vàng miếng SJC (Cty CP BTMH)",
-                "buy": "13.250.000",
-                "sell": "13.650.000"
-            },
-            {
-                "type": "Đồng vàng Kim Gia Bảo Hoa Sen",
-                "buy": "13.250.000",
-                "sell": "13.650.000"
             }
         ],
         "phu_quy": [
@@ -81,13 +81,13 @@
             },
             {
                 "type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
-                "buy": "155.800",
-                "sell": "160.600"
+                "buy": "157.600",
+                "sell": "162.500"
             },
             {
                 "type": "Đồng bạc mỹ nghệ 999",
-                "buy": "155.800",
-                "sell": "183.300"
+                "buy": "157.600",
+                "sell": "185.400"
             }
         ]
     }
