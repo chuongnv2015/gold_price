@@ -1,6 +1,33 @@
 {
-    "updated_at": "2026-12-21 14:02:19",
+    "updated_at": "2026-12-22 01:47:12",
     "prices": {
+        "btmh": [
+            {
+                "type": "Vàng nguyên liệu 999,9",
+                "buy": "11.800.000",
+                "sell": ""
+            },
+            {
+                "type": "Vàng nguyên liệu 99.9",
+                "buy": "11.750.000",
+                "sell": ""
+            },
+            {
+                "type": "Bạc Thỏi BTMH 1 lượng",
+                "buy": "1.533.000",
+                "sell": "1.580.000"
+            },
+            {
+                "type": "Bạc thỏi BTMH 999 1 KG",
+                "buy": "40.880.000",
+                "sell": "42.134.000"
+            },
+            {
+                "type": "Bạc Tứ Quý BTMH 999 1 lượng",
+                "buy": "1.533.000",
+                "sell": "1.804.000"
+            }
+        ],
         "phu_quy": [
             {
                 "type": "Vàng miếng SJC",
@@ -54,40 +81,13 @@
             },
             {
                 "type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
-                "buy": "154.400",
-                "sell": "159.200"
+                "buy": "154.000",
+                "sell": "158.800"
             },
             {
                 "type": "Đồng bạc mỹ nghệ 999",
-                "buy": "154.400",
-                "sell": "181.600"
-            }
-        ],
-        "btmh": [
-            {
-                "type": "Bạc Tứ Quý BTMH 999 1 lượng",
-                "buy": "1.542.000",
-                "sell": "1.814.000"
-            },
-            {
-                "type": "Bạc thỏi BTMH 999 1 KG",
-                "buy": "41.120.000",
-                "sell": "42.400.000"
-            },
-            {
-                "type": "Bạc Thỏi BTMH 1 lượng",
-                "buy": "1.542.000",
-                "sell": "1.590.000"
-            },
-            {
-                "type": "Vàng nguyên liệu 999,9",
-                "buy": "11.800.000",
-                "sell": ""
-            },
-            {
-                "type": "Vàng nguyên liệu 99.9",
-                "buy": "11.750.000",
-                "sell": ""
+                "buy": "154.000",
+                "sell": "181.200"
             }
         ]
     }
