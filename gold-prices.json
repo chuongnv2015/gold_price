@@ -1,6 +1,33 @@
 {
-    "updated_at": "2027-01-02 14:38:18",
+    "updated_at": "2027-01-02 23:04:35",
     "prices": {
+        "btmh": [
+            {
+                "type": "Vàng nguyên liệu 999,9",
+                "buy": "11.660.000",
+                "sell": ""
+            },
+            {
+                "type": "Vàng nguyên liệu 99.9",
+                "buy": "11.610.000",
+                "sell": ""
+            },
+            {
+                "type": "Vàng miếng SJC (Cty CP BTMH)",
+                "buy": "12.950.000",
+                "sell": "13.350.000"
+            },
+            {
+                "type": "Bạc Tứ Quý BTMH 999 1 lượng",
+                "buy": "1.523.000",
+                "sell": "1.792.000"
+            },
+            {
+                "type": "Bạc thỏi BTMH 999 1 KG",
+                "buy": "40.614.000",
+                "sell": "41.867.000"
+            }
+        ],
         "phu_quy": [
             {
                 "type": "Vàng miếng SJC",
@@ -61,33 +88,6 @@
                 "type": "Đồng bạc mỹ nghệ 999",
                 "buy": "152.300",
                 "sell": "179.200"
-            }
-        ],
-        "btmh": [
-            {
-                "type": "Vàng nguyên liệu 99.9",
-                "buy": "11.620.000",
-                "sell": ""
-            },
-            {
-                "type": "Vàng nguyên liệu 999,9",
-                "buy": "11.670.000",
-                "sell": ""
-            },
-            {
-                "type": "Vàng miếng SJC (Cty CP BTMH)",
-                "buy": "12.950.000",
-                "sell": "13.350.000"
-            },
-            {
-                "type": "Bạc Tứ Quý BTMH 999 1 lượng",
-                "buy": "1.523.000",
-                "sell": "1.792.000"
-            },
-            {
-                "type": "Bạc thỏi BTMH 999 1 KG",
-                "buy": "40.614.000",
-                "sell": "41.867.000"
             }
         ]
     }
